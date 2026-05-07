@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de Cores Profissional e Moderna -->
+    <color name="primary">#0F172A</color> <!-- Azul Marinho Arquiteto -->
+    <color name="primary_variant">#1E293B</color>
+    <color name="accent">#FACC15</color> <!-- Amarelo Vibrante -->
+    <color name="accent_dark">#EAB308</color>
+
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+
+    <!-- Texto -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status (Tons Pastel Profissionais) -->
+    <color name="status_open_bg">#DCFCE7</color>
+    <color name="status_open_text">#15803D</color>
+    <color name="status_pending_bg">#FEF9C3</color>
+    <color name="status_pending_text">#A16207</color>
+    <color name="status_closed_bg">#F1F5F9</color>
+    <color name="status_closed_text">#475569</color>
+
+    <color name="divider">#E2E8F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Chamados EJ Turing</string>
+    <string name="voltar">Voltar</string>
+    <string name="sem_chamados">O sistema não possui nenhum chamado</string>
+    <string name="filtrar">Filtrar</string>
+    <string name="local_prefix">Local: %1$s</string>
+</resources>
